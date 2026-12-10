@@ -13,9 +13,14 @@ Please read the guidelines below before working on an issue or new feature.
 ## Mentorship
 
 Some Cargo team members are available to directly mentor contributions to Cargo.
-See the [office hours] page for more information.
 
-[office hours]: https://github.com/rust-lang/cargo/wiki/Office-Hours
+Jacob Finkelman ([join](https://meet.rustnl.org/CargoOfficeHours)) with a focus on dependency resolution.
+
+- Wednesday: [1:00 PM US Eastern (America/New_York)](https://dateful.com/convert/eastern-time-et?t=1pm)
+
+There are links to add these events to your calendar at [rust-lang/calendar].
+
+[rust-lang/calendar]: https://github.com/rust-lang/calendar#how-do-i-subscribe-to-these-calendars
 
 ## Roadmap
 
